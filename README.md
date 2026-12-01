@@ -14,8 +14,7 @@ Aplicación web para una concesionaria de vehículos. AutoLatino permite explora
 ## Demo y cuentas de prueba
 
 - **Demo en vivo:** [https://autolatino-9da6c.web.app](https://autolatino-9da6c.web.app/)
-- **Usuario de prueba:** elnatodel89@gmail.com
-- **Contraseña de prueba:** 123456
+- **Credenciales de demostración:** se facilitan bajo solicitud. Contacta al propietario por mensaje privado; no se publican en este repositorio.
 
 ## Funcionalidades
 
